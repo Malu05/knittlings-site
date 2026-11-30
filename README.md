@@ -46,6 +46,8 @@ Check from a terminal: `dig +short knittlings.com` should list the four 185.199.
 2. Look at it locally: `python3 -m http.server 8765` in this folder, then open http://127.0.0.1:8765/.
    Check at phone width too, about 400 px wide.
 3. `git commit` and `git push`. GitHub publishes it within a minute or two.
+   If the push asks for a username, push with the GitHub CLI's login (`gh auth login` once):
+   `git -c credential.helper= -c credential.helper='!gh auth git-credential' push`
 
 This repo is **public**, because GitHub Pages needs a public repo on a free account. Never commit anything private.
 Commits here use the GitHub no-reply address (set in this repo's own git config), so no personal email is published.
