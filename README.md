@@ -13,7 +13,9 @@ Contact address on the pages: hello@higx.net.
 ## How it is hosted
 
 - **Pages:** GitHub Pages, served from this repo (`Malu05/knittlings-site`), branch `main`, folder `/`.
-  Repo settings → Pages shows its state. HTTPS is enforced there once GitHub has issued the certificate.
+  Repo settings → Pages shows its state. HTTPS is enforced, and GitHub renews the certificate by itself.
+  If the certificate ever gets stuck (it did at the start: nothing for an hour), remove the custom domain in Pages settings,
+  save, then add `knittlings.com` again. That made GitHub issue it at once.
 - **Domain:** bought at one.com. The one.com plan has domain, e-mail and their website builder, but **no file hosting and no SFTP**,
   so one.com only holds the DNS records.
 - **`CNAME`** (contains `knittlings.com`) tells GitHub which domain this is. Don't delete it.
